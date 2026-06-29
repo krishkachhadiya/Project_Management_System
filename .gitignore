@@ -1,0 +1,12 @@
+# Ignore frontend dependencies and build files
+node_modules/
+dist/
+.env
+
+# Ignore backend dependencies and secrets inside the subfolder
+backend/node_modules/
+backend/.env
+backend/.env.local
+
+# General OS files
+.DS_Store
